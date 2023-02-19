@@ -1,4 +1,7 @@
 Welcome to the AstroNavi wiki!
+Images may not represent the current layout. Layout will change if required. Version 20230219
+
+
 ![AstroNavigator Image](https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230218-125925.jpg)
 
 This is just a simple app. Three input masks.
@@ -52,7 +55,7 @@ There is one well known "Bug" in this software. Sometimes, after installation" t
 
 
 
-
+![AstroNavigator Image](https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230218-125941.jpg)
 
 
 
