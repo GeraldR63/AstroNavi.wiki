@@ -1,0 +1,56 @@
+Welcome to the AstroNavi wiki!
+
+
+This is just a simple app. Three input masks.
+
+Abbreviations: NA  (Nautical Almanac or Long Term Almanac)
+               DMS (Degree Minutes Seconds format as used by sailors and in the NA)
+               CB  (Celestial Body)
+               Ho  (Height observed with Sextant)
+               HC  (Height calculated by using corrections from NA)
+               DR  (Dead Reconnig. German: Koppelposition)
+
+First: Simple Navigation (SUN)
+Three input fields. All DMS format.  There is no real plausibility check. 
+
+Allowed DMS format is 0°0'0" to 000°00.0'00.00"
+
+The reason why I allow 00.0' (minutes) is just given by the NA.
+We read a sextant with xxx°yy'ss.ss" but in the NA we find figures like xxx°yy.y' but no seconds instead fractions of minutes.
+That's why I allow such stupid format which makes it hard to parse. Design of proper GUI takes much more effort than calculation of position.
+
+Input field Hc-computed can be at least your sextant reading of a given CB  or a corrected version.
+If you click on HO Button you get a much more complex mask to add a proper Sextant measurement (Headline: Sextant Correction).
+
+In the "Sextant Correction" Dialog you can add your Sextant measurment and add the corrections as given by Nautical Almanac. The Index Error is a figure related to your Sextant. You should know this figure and how to get it. 
+
+DIP is the altitude above sea level. You should know your altitude and get the DIP figure from NA.
+
+LIMB is used if taken SUN or MOON as CB. Get this figure from NA.
+Atmospheric corrections matter if the CB was nearby horizon.
+
+The mask will check input. If "Hc DMS", "Hc Decimal" and "Sextant Altitide SA" show green you can leave the mask by using back.
+The reset button will reset all of the fields but not Ho. 
+
+Minus sign: -000°00'00" and E,e,O,o,S,s instead of -  are treaded same. E000°00'00" is just same as first DMS in this row.
+
+The button "GET A FIX" will open a much more complex dialog.
+It requires all of the input as required by the NA calculations form.
+To check this mask after first install and add some proper values to the field first press "EXAMPLE NA".
+
+Than the data for three stars are loaded to the mask. After that you can check the math by pressing "CALC".
+The NA requires to iteration steps to get a proper position from your DR position. That's why first calculation gives as Status "Precision poor" plus red background. Press Calc a second time that you will get a second iteration calculation (That's exactly the way it works in NA) and a green background with "Precision good".
+
+To add data for three stars my choice was to manage this with three radio buttons. A tabbed dialog takes too much space at the screen. "CB#1 to CB#3" select one of three CB. You can only select the CB as offered by "PREV" and "NEXT" button. Others are not allowed. Because of a feature whoch calculates the position without a NA. All of the astro data are just inside the software. To use this mode press the check box "By NA or Calculated". Howver, this mode is up to now not implemented.
+
+You can add for each CB sighting by pressing "HO2HC" the "Sextant Correction" as described above. This data are only related to "CB#2, CB#2 and CB#3" but not to a real star. Remember this. It just calculates the figure for Hc and push it to the "Hc-omput" field of the given CB in the "Nautical Almanac" dialog, if called from this dialog. It do nothing else.
+
+
+There is one well known "Bug" in this software. Sometimes, after installation" the "Back" button in the "Sextant Correction" will not open the callers window.  Don't know what's wrong there. It works after initialized fist time correct as well. Maybe the reason is a false default after installation.
+
+
+
+
+
+
+
