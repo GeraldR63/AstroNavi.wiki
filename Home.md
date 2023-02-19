@@ -1,5 +1,5 @@
 Welcome to the AstroNavi wiki!
-
+![AstroNavigator Image](https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230218-125925.jpg)
 
 This is just a simple app. Three input masks.
 
