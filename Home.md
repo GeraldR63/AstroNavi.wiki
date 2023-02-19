@@ -1,5 +1,5 @@
 Welcome to the AstroNavi wiki!
-![AstroNavigator Image](https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230218-125925.jpg width='25')
+![AstroNavigator Image](https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230218-125925.jpg)
 
 This is just a simple app. Three input masks.
 
@@ -33,6 +33,8 @@ The mask will check input. If "Hc DMS", "Hc Decimal" and "Sextant Altitide SA" s
 The reset button will reset all of the fields but not Ho. 
 
 Minus sign: -000°00'00" and E,e,O,o,S,s instead of -  are treaded same. E000°00'00" is just same as first DMS in this row.
+
+![AstroNavigator Image](https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230218-125932.jpg)
 
 The button "GET A FIX" will open a much more complex dialog.
 It requires all of the input as required by the NA calculations form.
