@@ -8,14 +8,17 @@ Changelog:
 
 This is just a simple app. Three input masks.
 
-Abbreviations: NA  (Nautical Almanac or Long Term Almanac)
-               DMS (Degree Minutes Seconds format as used by sailors and in the NA)
-               CB  (Celestial Body)
-               Ho  (Height observed with Sextant)
-               HC  (Height calculated by using corrections from NA)
-               DR  (Dead Reconnig. German: Koppelposition)
-
+<hr>
+Abbreviations: <br>
+               NA  (Nautical Almanac or Long Term Almanac)<br>
+               DMS (Degree Minutes Seconds format as used by sailors and in the NA)<br>
+               CB  (Celestial Body)<br>
+               Ho  (Height observed with Sextant)<br>
+               HC  (Height calculated by using corrections from NA)<br>
+               DR  (Dead Reconnig. German: Koppelposition)<br>
+<hr>
 First: Simple Navigation (SUN)
+
 Three input fields. All DMS format.  There is no real plausibility check. 
 
 Allowed DMS format is 0°0'0" to 000°00.0'00.00"
@@ -26,6 +29,9 @@ That's why I allow such stupid format which makes it hard to parse. Design of pr
 
 Input field Hc-computed can be at least your sextant reading of a given CB  or a corrected version.
 If you click on HO Button you get a much more complex mask to add a proper Sextant measurement (Headline: Sextant Correction).
+
+<hr>
+Second: "Sextant Correction"
 
 In the "Sextant Correction" Dialog you can add your Sextant measurment and add the corrections as given by Nautical Almanac. The Index Error is a figure related to your Sextant. You should know this figure and how to get it. 
 
@@ -41,7 +47,12 @@ Minus sign: -000°00'00" and E,e,O,o,S,s instead of -  are treaded same. E000°0
 
 <img src="https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230220-123412.jpg" width="256" height="512">
 
-The button "GET A FIX" will open a much more complex dialog.
+The button "GET A FIX" in  the "Simple Navigation" dialog will open a much more complex dialog.
+
+<hr>
+Third: "Nautical Almanac"
+
+
 It requires all of the input as required by the NA calculations form.
 To check this mask after first install and add some proper values to the field first press "EXAMPLE NA".
 
