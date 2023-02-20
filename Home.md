@@ -1,6 +1,8 @@
 Welcome to the AstroNavi wiki!
 Images may not represent the current layout. Layout will change if required. Version 20230219
 
+Changelog:
+* 20230220 Added two buttons to allow increment/decrement of charset size
 
 <img src="https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230220-123404.jpg" width="256" height="512">
 
