@@ -14,8 +14,8 @@ Abbreviations: <br>
                DMS (Degree Minutes Seconds format as used by sailors and in the NA)<br>
                CB  (Celestial Body)<br>
                Ho  (Height observed with Sextant)<br>
-               HC  (Height calculated by using corrections from NA)<br>
-               DR  (Dead Reconnig. German: Koppelposition)<br>
+               Hc  (Height calculated by using corrections from NA)<br>
+               DR  (Dead Reconning. German: Koppelposition)<br>
 <hr>
 First: Simple Navigation (SUN)
 
