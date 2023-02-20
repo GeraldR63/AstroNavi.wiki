@@ -7,15 +7,45 @@ Changelog:
 <img src="https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230220-123404.jpg" width="256" height="512">
 
 This is just a simple app. Three input masks.
+ <table>
+  <tr>
+    <th>Abbreviatons</th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td>NA</td>
+    <td>(Nautical Almanac or Long Term Almanac)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>DMS</td>
+    <td>(Degree Minutes Seconds format as used by sailors and in the NA)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>CB</td>
+    <td>(Celestial Body)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Ho</td>
+    <td>(Height observed with Sextant)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Hc</td>
+    <td>(Height calculated by using corrections from NA)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>DR</td>
+    <td>(Dead Reconning. German: Koppelposition)</td>
+  </tr>
 
-<hr>
-Abbreviations: <br>
-               NA  (Nautical Almanac or Long Term Almanac)<br>
-               DMS (Degree Minutes Seconds format as used by sailors and in the NA)<br>
-               CB  (Celestial Body)<br>
-               Ho  (Height observed with Sextant)<br>
-               Hc  (Height calculated by using corrections from NA)<br>
-               DR  (Dead Reconning. German: Koppelposition)<br>
+</table> 
+
 <hr>
 First: Simple Navigation (SUN)
 
