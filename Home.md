@@ -37,7 +37,7 @@ The reset button will reset all of the fields but not Ho.
 
 Minus sign: -000°00'00" and E,e,O,o,S,s instead of -  are treaded same. E000°00'00" is just same as first DMS in this row.
 
-![AstroNavigator Image](https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230220-123412.jpg)
+<img src="https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230220-123412.jpg" width="256" height="512">
 
 The button "GET A FIX" will open a much more complex dialog.
 It requires all of the input as required by the NA calculations form.
@@ -54,8 +54,6 @@ You can add for each CB sighting by pressing "HO2HC" the "Sextant Correction" as
 There is one well known "Bug" in this software. Sometimes, after installation" the "Back" button in the "Sextant Correction" will not open the callers window.  Don't know what's wrong there. It works after initialized fist time correct as well. Maybe the reason is a false default after installation.
 
 
-
-![AstroNavigator Image](https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230220-123425.jpg)
-
+<img src="https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230220-123425.jpg" width="256" height="512">
 
 
