@@ -49,9 +49,10 @@ This is just a simple app. Three input masks.
 <hr>
 First: Simple Navigation (SUN)
 
-Three input fields. All DMS format.  There is no real plausibility check. 
+Three input fields. Two DMS format one HMS format.  There is no real plausibility check. 
 
-Allowed DMS format is 0°0'0" to 000°00.0'00.00"
+Allowed DMS format is 0°0'0" to 000°00.0'00.00"<br>
+Allowed HMS format is 00:00:00 (24h format)<br>
 
 The reason why I allow 00.0' (minutes) is just given by the NA.
 We read a sextant with xxx°yy'ss.ss" but in the NA we find figures like xxx°yy.y' but no seconds instead fractions of minutes.
