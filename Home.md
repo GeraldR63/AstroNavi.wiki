@@ -37,7 +37,7 @@ The reset button will reset all of the fields but not Ho.
 
 Minus sign: -000°00'00" and E,e,O,o,S,s instead of -  are treaded same. E000°00'00" is just same as first DMS in this row.
 
-![AstroNavigator Image](https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230218-125932.jpg)
+![AstroNavigator Image](https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230220-123412.jpg)
 
 The button "GET A FIX" will open a much more complex dialog.
 It requires all of the input as required by the NA calculations form.
