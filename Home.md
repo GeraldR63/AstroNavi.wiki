@@ -74,7 +74,7 @@ Atmospheric corrections matter if the CB was nearby horizon.
 The mask will check input. If "Hc DMS", "Hc Decimal" and "Sextant Altitide SA" show green you can leave the mask by using back.
 The reset button will reset all of the fields but not Ho. 
 
-Minus sign: -000°00'00" and E,e,O,o,S,s instead of -  are treaded same. E000°00'00" is just same as first DMS in this row.
+Minus sign: -000°00'00" and E,e,O,o,S,s instead of -  are treated same. E000°00'00" is just same as first DMS in this row.
 
 <img src="https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230220-123412.jpg" width="256" height="512">
 
