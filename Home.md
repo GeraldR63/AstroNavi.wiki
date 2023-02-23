@@ -43,6 +43,11 @@ This is just a simple app. Three input masks.
     <td>DR</td>
     <td>(Dead Reconning. German: Koppelposition)</td>
   </tr>
+  <tr>
+    <td></td>
+    <td>SRF</td>
+    <td>(Sight Reduction Form)</td>
+  </tr>
 
 </table> 
 
