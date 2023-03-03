@@ -4,7 +4,7 @@ Images may not represent the current layout. Layout will change if required. Ver
 Changelog:
 * 20230220 Added two buttons to allow increment/decrement of charset size
 
-<img src="https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230220-123404.jpg" width="256" height="512">
+<img src="https://github.com/GeraldR63/AstroNavi/blob/main/Simple%20Navigation%20SUN.jpg" width="256" height="512">
 
 This is just a simple app. Three input masks.
  <table>
@@ -81,7 +81,7 @@ The reset button will reset all of the fields but not Ho.
 
 Minus sign: -000°00'00" and E,e,O,o,S,s instead of -  are treated same. E000°00'00" is just same as first DMS in this row.
 
-<img src="https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230220-123412.jpg" width="256" height="512">
+<img src="https://github.com/GeraldR63/AstroNavi/blob/main/Sextant%20Correction.jpg" width="256" height="512">
 
 The button "GET A FIX" in  the "Simple Navigation" dialog will open a much more complex dialog.
 
@@ -103,6 +103,22 @@ You can add for each CB sighting by pressing "HO2HC" the "Sextant Correction" as
 There is one well known "Bug" in this software. Sometimes, after installation" the "Back" button in the "Sextant Correction" will not open the callers window.  Don't know what's wrong there. It works after initialized fist time correct as well. Maybe the reason is a false default after installation.
 
 
-<img src="https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230220-123425.jpg" width="256" height="512">
+<img src="https://github.com/GeraldR63/AstroNavi/blob/main/NauticalAlmanac.jpg" width="256" height="512">
+
+The software also offers a dialog to modify the data of Celestial Bodys (up to now, 20230303 not vo SUN, MOON and PLANETS) to get proper precalculations of SHA and DECLINATION to become "independent" from an ALMANAC. However, that's bad practice. Buy and use an ALMANAC. This software reduce the time to calculate a position from up to 5 hours to a few seconds but it offers methods and know how to do it completely by yourself!
+
+<img src="https://github.com/GeraldR63/AstroNavi/blob/main/CB%20Correction.jpg" width="256" height="512">
+
+
+The way this dialog works:
+* Find CB by using NEXT and PREV button.
+* Change SHA, SHAcorrction, DECLINATION and DECLINATIONcorrection plus Date and Time and compare SHA Today, DECLINATION Today with the figures for given time in the ALMANAC. Change the correction values or start values (DHA/DECLINATION) until the results for different month are good. Data is stored to the cellphones Shared Preferences memory. If you want to reset data to the implemented defaults than just press RESET button for the shown CB. This do not work up to now (20230303) for SUN, CB, PLANETS.
+
+
+
+
+
+
+
 
 
