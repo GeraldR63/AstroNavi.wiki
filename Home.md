@@ -1,4 +1,9 @@
 Welcome to the AstroNavi wiki!
+Special Thanks to P.Lutus and his "eph". This software uses some ideas of P.Lutus but in my opinion it's very different.
+
+<a href="https://arachnoid.com/celestial_navigation/index.html">Link to P.Lutus web site</a>
+
+
 Images may not represent the current layout. Layout will change if required. Version 20230219
 
 Changelog:
@@ -106,7 +111,11 @@ There is one well known "Bug" in this software. Sometimes, after installation" t
 
 <img src="https://github.com/GeraldR63/AstroNavi/blob/main/NauticalAlmanac.jpg" width="256" height="512">
 
-The software also offers a dialog to modify the data of Celestial Bodys (up to now, 20230303 not vo SUN, MOON and PLANETS) to get proper precalculations of SHA and DECLINATION to become "independent" from an ALMANAC. However, that's bad practice. Buy and use an ALMANAC. This software reduce the time to calculate a position from up to 5 hours to a few seconds but it offers methods and know how to do it completely by yourself!
+<hr>
+Fourth: "Celestial Body Correction"
+
+
+The software also offers a dialog to modify the data of Celestial Bodys used in this software (up to now, 20230303 not for SUN, MOON and PLANETS) to get proper precalculations of SHA and DECLINATION to become "independent" from an ALMANAC. However, that's bad practice. Buy and use an ALMANAC. This software reduce the time to calculate a position from up to 5 hours to a few seconds but it offers methods and know how to do it completely by yourself!
 
 <img src="https://github.com/GeraldR63/AstroNavi/blob/main/CB%20Correction.jpg" width="256" height="512">
 
