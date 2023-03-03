@@ -112,7 +112,7 @@ The software also offers a dialog to modify the data of Celestial Bodys (up to n
 
 The way this dialog works:
 * Find CB by using NEXT and PREV button.
-* Change SHA, SHAcorrction, DECLINATION and DECLINATIONcorrection plus Date and Time and compare SHA Today, DECLINATION Today with the figures for given time in the ALMANAC. Change the correction values or start values (DHA/DECLINATION) until the results for different month are good. Data is stored to the cellphones Shared Preferences memory. If you want to reset data to the implemented defaults than just press RESET button for the shown CB. This do not work up to now (20230303) for SUN, CB, PLANETS.
+* Change SHA, SHAcorrection, DECLINATION and DECLINATIONcorrection plus Date and Time and compare SHA Today, DECLINATION Today with the figures for given time in the ALMANAC. Change the correction values or start values (DHA/DECLINATION) until the results for different month are good. Data is stored to the cellphones Shared Preferences memory. If you want to reset data to the implemented defaults than just press RESET button for the shown CB. This do not work up to now (20230303) for SUN, CB, PLANETS.
 
 
 
