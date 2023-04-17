@@ -78,16 +78,15 @@ Second: "Sextant Correction"
 In the "Sextant Correction" Dialog you can add your Sextant measurment and add the corrections as given by Nautical Almanac. The Index Error is a figure related to your Sextant. You should know this figure and how to get it. 
 
 DIP is the altitude above sea level. You should know your altitude and get the DIP figure from NA.
-
-LIMB is used if taken SUN or MOON as CB. Get this figure from NA.
 Atmospheric corrections matter if the CB was nearby horizon.
+You can add LIMB taken from NA as additional corrections.
 
 The mask will check input. If "Hc DMS", "Hc Decimal" and "Sextant Altitide SA" show green you can leave the mask by using back.
 The reset button will reset all of the fields but not Ho. 
 
 Minus sign: -000°00'00" and E,e,O,o,S,s instead of -  are treated same. E000°00'00" is just same as first DMS in this row.
 
-<img src="https://github.com/GeraldR63/AstroNavi/blob/main/Sextant%20Correction.jpg" width="256" height="512">
+<img src="https://github.com/GeraldR63/AstroNavi/blob/main/Sextant%20Correction%2020230317.jpg" width="256" height="512">
 
 The button "GET A FIX" in  the "Simple Navigation" dialog will open a much more complex dialog.
 
