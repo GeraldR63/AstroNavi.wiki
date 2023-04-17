@@ -10,7 +10,7 @@ Changelog:
 * 20230303 Masses of changes made to Astronavigator. GUI changed, calculation support now 3 modes, a lot of more or less simple bugs also fixed           
 * 20230220 Added two buttons to allow increment/decrement of charset size
 
-<img src="https://github.com/GeraldR63/AstroNavi/blob/main/Simple%20Navigation%20SUN.jpg" width="256" height="512">
+<img src="https://github.com/GeraldR63/AstroNavi/blob/main/Screenshot_20230314-093844.jpg" width="256" height="512">
 
 This is just a simple app. Three input masks.
  <table>
