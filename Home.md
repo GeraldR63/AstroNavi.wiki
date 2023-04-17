@@ -81,6 +81,12 @@ DIP is the altitude above sea level. You should know your altitude and get the D
 Atmospheric corrections matter if the CB was nearby horizon.
 You can add LIMB taken from NA as additional corrections.
 
+The current version of this software calculates the DIP  by entering the height above sealevel in meters. A user can enter the DIP from the NA 
+if available instead of using the internal calculation,
+
+The dialog also offers to calculate the refraction by entering temparature and airpressure while measuring the CB. It#s also possible to enter
+refraction from NA instead.
+
 The mask will check input. If "Hc DMS", "Hc Decimal" and "Sextant Altitide SA" show green you can leave the mask by using back.
 The reset button will reset all of the fields but not Ho. 
 
